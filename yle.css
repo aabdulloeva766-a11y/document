@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+}
+.img{
+    width: 100%;
+}
+img{
+    width: 15%;
+}
+.box{
+    display: flex;
+}
+p{
+    margin: 10px;
+}
